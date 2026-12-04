@@ -28,6 +28,9 @@ Left: without the mod. Right: with Mod UI Fixes 1.3.1.
 **Refined Types:** translated resource type name.
 ![Refined Types](art/compare/side/06_refinedtypes.png)
 
+**Mekanism gauges in JEI:** right-clicking the gold gauge in a Chemical Oxidizer recipe now opens gold's uses. Without the mod, nothing happens.
+![Mekanism gauge click](art/compare/side/07_mek_jei_gauge_click.png)
+
 More comparisons are in [`art/compare/side`](art/compare/side).
 
 ## Adding a language
