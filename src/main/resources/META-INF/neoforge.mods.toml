@@ -1,0 +1,69 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="moduifixes"
+version="${mod_version}"
+displayName="Mod UI Fixes for SB4"
+authors="StrawberrySushi_"
+logoFile="logo.png"
+logoBlur=false
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Client-side UI fixes for FTB StoneBlock 4, mostly so that translations show up.
+
+- McJtyLib: GUI labels, buttons and tooltips (RFTools, XNet) use translation keys, so a resource pack can translate them.
+- McJtyLib: item icons in filter tooltips no longer overlap the tooltip text.
+- Custom Machinery: blocks in structure requirement lists show the mod that adds them, e.g. "Casing (Mekanism)".
+- Custom Machinery: requirement ranges ("Greater than 450.0", "Between 1 and 5") use translation keys.
+- Refined Types: resource type names (Soul, Source) use the mod's own translation keys.
+- Mekanism: clicking a fluid or chemical gauge in a JEI recipe opens its recipes and uses.
+
+Every fix is optional: if a target mod is missing or has changed, that fix is skipped.
+'''
+
+[[dependencies.moduifixes]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moduifixes]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moduifixes]]
+modId="mcjtylib"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="custommachinery"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="refinedtypes"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moduifixes]]
+modId="mekanism"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[mixins]]
+config="moduifixes.mixins.json"

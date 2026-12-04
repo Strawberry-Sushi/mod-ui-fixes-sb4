@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "moduifixes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "mcjty.AbstractLabelMixin",
+    "mcjty.ToggleButtonMixin",
+    "mcjty.WindowMixin",
+    "mcjty.TooltipBuilderMixin",
+    "mcjty.TooltipRenderMixin",
+    "mcjty.ClientTooltipIconMixin",
+    "custommachinery.UtilsMixin",
+    "custommachinery.RestrictionMixin",
+    "custommachinery.RangeMixin",
+    "refinedtypes.TypeMixin",
+    "mekanism.MekJeiWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
