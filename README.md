@@ -18,18 +18,22 @@ Mod UI Fixes for SB4 is a small client-side mod made for the FTB StoneBlock 4 mo
 
 Left: without the mod. Right: with Mod UI Fixes 1.3.1.
 
-**McJtyLib filter tooltip:** icons no longer cover the text, and the F1 hint is translated.
-![Filter tooltip](art/compare/side/02_filter_tooltip.png)
-
-**Custom Machinery:** translated temperature range and mod names in the structure list.
-![Range](art/compare/side/04_cm_range.png)
-![Structure](art/compare/side/05_cm_structure.png)
-
-**Refined Types:** translated resource type name.
-![Refined Types](art/compare/side/06_refinedtypes.png)
+**Custom Machinery structure list:** each block now shows the mod that adds it.
+![Structure](art/compare/side/01_cm_structure.png)
 
 **Mekanism gauges in JEI:** right-clicking the gold gauge in a Chemical Oxidizer recipe now opens gold's uses. Without the mod, nothing happens.
-![Mekanism gauge click](art/compare/side/07_mek_jei_gauge_click.png)
+![Mekanism gauge click](art/compare/side/02_mek_jei_gauge_click.png)
+
+The rest add translation keys for text that was hardcoded in English.
+
+**McJtyLib filter tooltip:** the tooltip lines and F1 hint can be translated, and icons no longer cover the text.
+![Filter tooltip](art/compare/side/04_filter_tooltip.png)
+
+**Custom Machinery:** translated temperature range in JEI.
+![Range](art/compare/side/06_cm_range.png)
+
+**Refined Types:** translated resource type name.
+![Refined Types](art/compare/side/07_refinedtypes.png)
 
 More comparisons are in [`art/compare/side`](art/compare/side).
 
